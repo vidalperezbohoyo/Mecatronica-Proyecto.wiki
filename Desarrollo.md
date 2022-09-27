@@ -12,5 +12,6 @@ Funciona de la siguiente manera: el engranaje mellado hace avanzar al engranaje 
 
 #### Ruedas
 
-Las ruedas tienen radios con forma helicoidal para aportar flexibilidad. El grosor de la rueda será fino para disminuir el peso. Además se recubrirán de caucho o goma eva para aportar mayor agarre y amortiguación. La idea de todas las partes de este robot será minimizar el peso al máximo para permitir una mayor altura en el salto. 
+Las ruedas tienen radios con forma helicoidal para aportar flexibilidad. El grosor de la rueda será fino para disminuir el peso. Además se recubrirán de caucho o goma eva para aportar mayor agarre y amortiguación. La idea de todas las partes de este robot será minimizar el peso al máximo para permitir una mayor altura en el salto.
+
 
