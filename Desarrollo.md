@@ -10,3 +10,7 @@ El mecanismo del salto debe permitir almacenar una energía y liberarla de golpe
 Funciona de la siguiente manera: el engranaje mellado hace avanzar al engranaje cremallera comprimiendo así el muelle. Cuando se pierda el agarre en la zona sin dientes del engranaje, liberará el muelle de golpe. El engranaje mellado puede girar siempre en el mismo sentido repitiendo este comportamiento continuamente.
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/4d8fb42b9ff5bd126931c8bbf6a18e3818214040/imagenes/mecanismoBoceto.jpeg)
 
+#### Ruedas
+
+Las ruedas tienen radios con forma helicoidal para aportar flexibilidad. El grosor de la rueda será fino para disminuir el peso. Además se recubrirán de caucho o goma eva para aportar mayor agarre y amortiguación. La idea de todas las partes de este robot será minimizar el peso al máximo para permitir una mayor altura en el salto. 
+
