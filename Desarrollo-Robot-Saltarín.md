@@ -37,9 +37,8 @@ En cuanto le ponemos peso el salto apenas es de 8cm.
 Comprimir los muelles requiere de mucha fuerza. ¿Será capaz el motor de darla?
 El aluminio desliza bien en los agujeros de la pieza debido a que tienen una tolerancia de 0.2mm
 
-Ahora vamos a colocarle el piñón al motor y vamos a montar un prototipo cutre en madera para comprobar si el motor puede.  
-
-
+Ahora vamos a colocarle el piñón al motor y vamos a montar un prototipo en madera para comprobar si el motor puede.  
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/c0f7ea6893505958f454e4faba84947be5498a3d/imagenes/montajemecanismo1.JPEG)
 Lo que probamos es que el mecanismo es funcional al 100% pero el robot es inviable. 
 - El mecanismo es muy bruto: tiene una compresión en la que todas las piezas sufren tracción y una liberación de la energía del muelle  
 muy rápida de manera que el golpe contra la mesa es bestial. Esto hace que las piezas acabasen partiéndose al tiempo.
