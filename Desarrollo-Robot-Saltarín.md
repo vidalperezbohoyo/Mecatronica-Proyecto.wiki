@@ -25,5 +25,8 @@ Para este prototipo usamos:
 - Servomotor de 360º MG995
 - Piezas impresas en 3D
 
+Diseño CAD:
 
-
+Así queda una vez montado:
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/98d0e26fc6f4a4cb5d102d0f0b314b669d7f48d3/imagenes/mecanismo1.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/98d0e26fc6f4a4cb5d102d0f0b314b669d7f48d3/imagenes/mecanismoGif.gif)
