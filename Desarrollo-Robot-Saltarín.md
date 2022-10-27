@@ -1,5 +1,3 @@
-# Desarrollo del proyecto
-
 En esta página de la wiki iremos subiendo todo acerca del desarrollo del proyecto, complicaciones, ideas, cambios, pruebas…
 
 ### Primeras ideas del diseño del robot
