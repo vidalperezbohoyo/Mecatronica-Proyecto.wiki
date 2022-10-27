@@ -13,3 +13,17 @@ Funciona de la siguiente manera: el engranaje mellado hace avanzar al engranaje 
 Las ruedas tienen radios con forma helicoidal para aportar flexibilidad. El grosor de la rueda será fino para disminuir el peso. Además se recubrirán de caucho o goma eva para aportar mayor agarre y amortiguación. La idea de todas las partes de este robot será minimizar el peso al máximo para permitir una mayor altura en el salto.
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/wheel.jpeg?raw=true)
+
+### Prototipo de mecanismo de salto
+Para este prototipo usamos:
+- 2x Muelles fuertes
+- 2x Tubo de aluminio de 8mm
+- 2x Bridas
+- 4x Tornillos M3 15mm 
+- 4x Tuercas M3
+- 2x Almohadillas antideslizantes
+- Servomotor de 360º MG995
+- Piezas impresas en 3D
+
+
+
