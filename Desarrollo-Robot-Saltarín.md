@@ -27,6 +27,29 @@ Para este prototipo usamos:
 
 Diseño CAD:
 
-Así queda una vez montado:
+Resultado:
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/98d0e26fc6f4a4cb5d102d0f0b314b669d7f48d3/imagenes/mecanismo1.JPEG)
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/98d0e26fc6f4a4cb5d102d0f0b314b669d7f48d3/imagenes/mecanismoGif.gif)
+
+Observaciones:
+Si comprimimos el muelle y lo liberamos rápido, el sistema salta en torno a 50cm ya que es ligero al haber usado aluminio.  
+En cuanto le ponemos peso el salto apenas es de 8cm.  
+Comprimir los muelles requiere de mucha fuerza. ¿Será capaz el motor de darla?
+El aluminio desliza bien en los agujeros de la pieza debido a que tienen una tolerancia de 0.2mm
+
+Ahora vamos a colocarle el piñón al motor y vamos a montar un prototipo cutre en madera para comprobar si el motor puede.  
+
+
+Lo que probamos es que el mecanismo es funcional al 100% pero el robot es inviable. 
+- El mecanismo es muy bruto: tiene una compresión en la que todas las piezas sufren tracción y una liberación de la energía del muelle  
+muy rápida de manera que el golpe contra la mesa es bestial. Esto hace que las piezas acabasen partiéndose al tiempo.
+
+- Toda la fuerza de compresión recae sobre la palanca que realiza el piñón sobre el engranaje cremallera haciendo que después de  
+probarlo un rato, el engranaje cremallera partiera.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/98d0e26fc6f4a4cb5d102d0f0b314b669d7f48d3/imagenes/mecanismo%20da%C3%B1ado.jpg)
+
+- El motor sufre mucho: estamos usando un servo 360 con engranajes metálicos y tiene la fuerza justa para funcionar. El motor prácticamente se bloquea. Esto eleva mucho el consumo en A y acabaría quemándose. Esto usando un segundo par de muelles más blandos que los primeros (los primeros imposibles de comprimir con este motor).
+
+- El peso: un factor determinante en un robot que salta. Un motor mas potente => más metal, batería más grande y driver más grande => más peso. 
+
+Por esto, consideramos que este proyecto no es factible para nosotros. Por ello vamos a comenzar otro nuevo. Para esto sirven los prototipos, para poder probar el concepto y ver si realmente es viable o no.
