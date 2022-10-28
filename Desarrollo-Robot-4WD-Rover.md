@@ -13,6 +13,6 @@ Las ruedas se podrían ver como un cilindro con una ranura donde insertar una ju
 ## 
 
 # Comenzando con el diseño del robot
-
+Vamos a empezar diseñando la rueda porque es el modelo más sencillo. A partir de ahí iremos construyendo el resto del robot.
 ## El primer modelo 3D: La rueda
-
+Lo primero que tenemos que hacer es tener claro como va a ser nuestra rueda y crear un diseño 2D con todas las medidas necesarias para llevarlo al 3D.
