@@ -18,3 +18,5 @@ Vamos a empezar diseñando la rueda porque es el modelo más sencillo. A partir 
 Lo primero que tenemos que hacer es tener claro como va a ser nuestra rueda y crear un diseño 2D con todas las medidas necesarias para llevarlo al 3D.
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/rueda.png?raw=true)
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/Rueda3D.gif?raw=true)
