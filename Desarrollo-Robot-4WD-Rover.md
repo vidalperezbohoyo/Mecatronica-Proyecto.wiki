@@ -19,4 +19,4 @@ Lo primero que tenemos que hacer es tener claro como va a ser nuestra rueda y cr
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/rueda.png?raw=true)
 
-![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/Rueda3D.gif?raw=true)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/Rueda.gif?raw=true)
