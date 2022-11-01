@@ -53,7 +53,7 @@ Le quitamos uno de los dos huecos de brida y solo dejamos 2 tornillos en diagona
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/abraza_motor_medidas.png?raw=true)
 
-## Abraza motor-Rotula
+## Abraza motor-Rótula
 Esta pieza unirá la pieza anterior con la base del robot y el servomotor a través de un eje (tornillo) que permitirá el giro de la rueda en un rango de 180º. 
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/abrazamotor-rotula.png?raw=true)
