@@ -20,3 +20,6 @@ Lo primero que tenemos que hacer es tener claro como va a ser nuestra rueda y cr
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/rueda.png?raw=true)
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/Rueda.gif?raw=true)
+
+## Abraza motor
+Para unir el motor al resto del robot tenemos que diseñar una pieza, la cual sostendrá el motor con una brida.  
