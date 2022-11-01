@@ -23,5 +23,27 @@ Lo primero que tenemos que hacer es tener claro como va a ser nuestra rueda y cr
 
 ## Abraza motor
 Para unir el motor al resto del robot tenemos que diseñar una pieza, la cual sostendrá el motor con unas bridas.
-### Primer diseño 
+### Boceto inicial 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/primer_dise%C3%B1o_abraza_motor.jpeg.PNG?raw=true) 
+
+### Version 1.0
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/img_abraza_motor_v1.JPEG?raw=true)
+
+Esta es la primera versión que hicimos. Tenía hueco para dos bridas y para 4 tornillos que lo unirían con la siguiente etapa. 
+**Contras: ** Como no tenía tope, se deslizaba y el motor rotaba un poco sobre sí mismo (Incluso con ambas bridas apretadas al máximo).
+
+### Versión 2.0 
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/imagen_abraza_motor_v2.JPEG?raw=true)
+
+Añadimos una extensión que mediante un tornillo fija el motor, ya no rota ni se traslada. 
+**Contras: ** 
+1. Nos percatamos que con una brida era suficiente, puesto que no se movía nada. 
+2. 4 tornillos para fijar la siguiente etapa era excesivo.
+3. La ranura de la tuerca solo abrazaba la tuerca por 2 lados haciendo que la tuerca no se quedara bien en su sitio y rotase sobre sí misma, esto hacía imposible sacar el tornillo (Nos pasó). 
+
+### Versión 3.0 (Definitivo)
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/img_abraza_motor_v3.JPEG?raw=true) 
+
+Le quitamos uno de los dos huecos de brida y solo dejamos 2 tornillos en diagonal para maximizar la fuerza. Además, las tuercas ya están abrazadas por 4 de sus 6 lados, esto resulve el problema de rotación sobre sí misma.
