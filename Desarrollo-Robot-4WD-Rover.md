@@ -48,3 +48,7 @@ Añadimos una extensión que mediante un tornillo fija el motor, ya no rota ni s
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/img_abraza_motor_v3.JPEG?raw=true) 
 
 Le quitamos uno de los dos huecos de brida y solo dejamos 2 tornillos en diagonal para maximizar la fuerza. Además, las tuercas ya están abrazadas por 4 de sus 6 lados, esto resulve el problema de rotación sobre sí misma.
+
+### Plano versión final
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/abraza_motor_medidas.png?raw=true)
