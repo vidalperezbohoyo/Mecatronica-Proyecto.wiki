@@ -29,15 +29,16 @@ Para unir el motor al resto del robot tenemos que diseñar una pieza, la cual so
 ### Version 1.0
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/img_abraza_motor_v1.JPEG?raw=true)
 
-Esta es la primera versión que hicimos. Tenía hueco para dos bridas y para 4 tornillos que lo unirían con la siguiente etapa. 
-**Contras: ** Como no tenía tope, se deslizaba y el motor rotaba un poco sobre sí mismo (Incluso con ambas bridas apretadas al máximo).
+Esta es la primera versión que hicimos. Tenía hueco para dos bridas y para 4 tornillos que lo unirían con la siguiente etapa.  
+Contras: Como no tenía tope, se deslizaba y el motor rotaba un poco sobre sí mismo (Incluso con ambas bridas apretadas al máximo).
 
 ### Versión 2.0 
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/imagen_abraza_motor_v2.JPEG?raw=true)
 
-Añadimos una extensión que mediante un tornillo fija el motor, ya no rota ni se traslada. 
-**Contras: ** 
+Añadimos una extensión que mediante un tornillo fija el motor, ya no rota ni se traslada.
+
+Contras:  
 1. Nos percatamos que con una brida era suficiente, puesto que no se movía nada. 
 2. 4 tornillos para fijar la siguiente etapa era excesivo.
 3. La ranura de la tuerca solo abrazaba la tuerca por 2 lados haciendo que la tuerca no se quedara bien en su sitio y rotase sobre sí misma, esto hacía imposible sacar el tornillo (Nos pasó). 
