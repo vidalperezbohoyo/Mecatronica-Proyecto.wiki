@@ -21,3 +21,17 @@
 El **precio** aproximado de los materiales es de: 56€
 
 # Listado de piezas impresas en 3D
+
+# Montaje
+## Paso 1
+Montamos la pieza **abraza-motor** en el motor y la atornillamos al mismo usando un tornillo M3 10mm.
+## Paso 2
+Introducimos una brida en el hueco de la pieza anterior para unirla al motor. Apretamos fuertemente la brida.
+## Paso 3
+Insertamos en la pieza de la **rueda** una tuerca M3 y el tornillo M3 8mm. Encajamos la rueda en el eje del motor y atornillamos para dejar la rueda fija en el eje. (Nótese como se introduce la llave allen para realizar el apriete).
+## Paso 4
+Encajamos la junta tórica en la ranura de la rueda de esta manera.
+## Paso 5
+Tomamos la pieza **abraza-motor-rótula** y le insertamos el tornillo M4 hexagonal de la siguiente manera.
+# Paso 6 
+Unimos las piezas **abraza-motor** y **abraza-motor-rótula** mediante 2 tornillos M3 16mm
