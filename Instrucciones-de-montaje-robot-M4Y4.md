@@ -46,6 +46,6 @@ Tomamos la pieza **abraza-motor-rótula** y le insertamos el tornillo M4 35mm he
 
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso5.JPEG)
-# Paso 6 
+## Paso 6 
 Unimos las piezas **abraza-motor** y **abraza-motor-rótula** mediante 2 tornillos M3 16mm    
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso6.JPEG)
