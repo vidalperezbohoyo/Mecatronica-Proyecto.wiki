@@ -65,3 +65,9 @@ Esta pieza unirá la pieza anterior con la base del robot y el servomotor a trav
 
 ### Plano
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/abrazamotor-rotula.png?raw=true)
+
+# Control del robot 
+El control del robot lo vamos a hacer remotamente vía un módulo Bluetooth HC-05 / HC-06. Este mantiene una comunicación inalámbrica con nuestro teléfono y se comunica con el robot mediante Puerto Serie.
+El cerebro del robot será una FPGA Alhambra II y la programamos vía IceStudio.
+El objetivo es usar un bloque de IceStudio que nos permite usar un pin como Rx (recepción) serial, y leer los byte enviados (bus de 8bits).
+Para que la comunicación tenga sentido, necesitamos crear un protocolo que con sólo 8bits de información sea capaz de codificar el estado del robot.
