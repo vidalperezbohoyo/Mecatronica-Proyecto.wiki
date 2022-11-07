@@ -24,14 +24,27 @@ El **precio** aproximado de los materiales es de: 56€
 
 # Montaje
 ## Paso 1
-Montamos la pieza **abraza-motor** en el motor y la atornillamos al mismo usando un tornillo M3 10mm.
+Montamos la pieza **abraza-motor** en el motor y la atornillamos al mismo usando un tornillo M3 10mm.  
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso1.JPEG)
 ## Paso 2
-Introducimos una brida en el hueco de la pieza anterior para unirla al motor. Apretamos fuertemente la brida.
+Introducimos una brida en el hueco de la pieza anterior para unirla al motor. Apretamos fuertemente la brida.  
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso2.JPEG)
 ## Paso 3
-Insertamos en la pieza de la **rueda** una tuerca M3 y el tornillo M3 8mm. Encajamos la rueda en el eje del motor y atornillamos para dejar la rueda fija en el eje. (Nótese como se introduce la llave allen para realizar el apriete).
+Insertamos en la pieza de la **rueda** una tuerca M3 y el tornillo M3 8mm. Encajamos la rueda en el eje del motor y atornillamos para dejar la rueda fija en el eje. (Nótese como se introduce la llave allen para realizar el apriete).  
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso3.JPEG)
+
 ## Paso 4
-Encajamos la junta tórica en la ranura de la rueda de esta manera.
+Encajamos la junta tórica en la ranura de la rueda de esta manera.  
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso4.JPEG)
 ## Paso 5
-Tomamos la pieza **abraza-motor-rótula** y le insertamos el tornillo M4 hexagonal de la siguiente manera.
+Tomamos la pieza **abraza-motor-rótula** y le insertamos el tornillo M4 hexagonal de la siguiente manera.  
+
+
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso5.JPEG)
 # Paso 6 
-Unimos las piezas **abraza-motor** y **abraza-motor-rótula** mediante 2 tornillos M3 16mm
+Unimos las piezas **abraza-motor** y **abraza-motor-rótula** mediante 2 tornillos M3 16mm    
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso6.JPEG)
