@@ -8,6 +8,7 @@
 - 8x Tornillo M3 16mm (Allen)
 - 8x Tornillo M3 55mm (Allen)
 - 8x Tornillo M4 10mm (Allen)
+- 4x Tornillo M4 35mm (Hexagonal)
 
 ## Electrónica
 - 4x Motor DC 6V 130RPM modelo JGA25-370
@@ -41,7 +42,7 @@ Encajamos la junta tórica en la ranura de la rueda de esta manera.
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso4.JPEG)
 ## Paso 5
-Tomamos la pieza **abraza-motor-rótula** y le insertamos el tornillo M4 hexagonal de la siguiente manera.  
+Tomamos la pieza **abraza-motor-rótula** y le insertamos el tornillo M4 35mm hexagonal de la siguiente manera.  
 
 
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso5.JPEG)
