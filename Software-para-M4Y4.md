@@ -20,20 +20,20 @@ if not maya.connect():
 print("Conected\n")
 
 config = maya.RobotConfig
-    config.frontRightSpeed = 7 # Max velocidad
-    config.frontLeftSpeed = 7 # Max velocidad
-    config.rearRightSpeed = 7 # Max velocidad
-    config.rearLeftSpeed = 7 # Max velocidad
+config.frontRightSpeed = 7 # Max velocidad
+config.frontLeftSpeed = 7 # Max velocidad
+config.rearRightSpeed = 7 # Max velocidad
+config.rearLeftSpeed = 7 # Max velocidad
     # Aqui puedes rellenar el resto de campos (angulos etc)
 maya.sendConfig(config)
 
 time.sleep(4)
 
 config = maya.RobotConfig
-    config.frontRightSpeed = 0 # Parado
-    config.frontLeftSpeed = 0 # Parado
-    config.rearRightSpeed = 0 # Parado
-    config.rearLeftSpeed = 0 # Parado
+config.frontRightSpeed = 0 # Parado
+config.frontLeftSpeed = 0 # Parado
+config.rearRightSpeed = 0 # Parado
+config.rearLeftSpeed = 0 # Parado
     # Aqui puedes rellenar el resto de campos (angulos etc)
 maya.sendConfig(config)
 
