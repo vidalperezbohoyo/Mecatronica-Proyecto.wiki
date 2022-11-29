@@ -41,3 +41,5 @@ maya.disconnect()
 
 ```
 
+En este ejemplo, el robot se mueve a velocidad máxima durante 4 segundos y después se detiene.
+Después se cierra la conexión con el robot y termina el programa.
