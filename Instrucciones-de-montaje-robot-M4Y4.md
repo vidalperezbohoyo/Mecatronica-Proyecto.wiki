@@ -51,10 +51,30 @@ Unimos las piezas **abraza-motor** y **abraza-motor-rótula** mediante 2 tornill
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/d05767bd8eb5312c80627f3e5ef58cb89a53d678/imagenes/montaje-paso6.JPEG)
 
 ## Paso 7
-
-
+Insertamos 4 tuercas M3 en los huecos hexagonales de la pieza **rótula**.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/993b71470146a8c4647ccf22e0a1b43bd962eedc/imagenes/montaje-paso7.JPEG)
 
 ## Paso 8
+Introducimos una arandela en el tornillo M4 del conjunto anterior y le aplicamos un poco de grasa. Es importante la grasa para reducir la fricción con la siguiente pieza.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/993b71470146a8c4647ccf22e0a1b43bd962eedc/imagenes/montaje-paso8-2.JPEG)
+
 ## Paso 9
+Introducimos la pieza anterior en el tornillo. Agregamos otra arandela superior y un poco de grasa. Unimos todo con una tuerca M4 auto-blocante.
+La tuerca no debe de bloquear la pieza por completo. Hay que dejarla un poco suelta para que ambas piezas roten libremente.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/993b71470146a8c4647ccf22e0a1b43bd962eedc/imagenes/montaje-paso9-2.JPEG)
+
 ## Paso 10
+Cogemos la pieza **rotador** y le introducimos en esta pequeña ranura una tuerca M3. Es importante que entre hasta el fondo si esté alineada con el agujero de la cara cilíndrica.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/108e9f251f10c497877184ea19e495ff0fdbb219/imagenes/montaje-paso10.JPEG)
+
 ## Paso 11
+Introducimos la pieza en el tornillo largo y nos aseguramos que encaje bien la tuerca auto-blocante anterior. (La punta del tornillo debe quedar al ras)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/108e9f251f10c497877184ea19e495ff0fdbb219/imagenes/montaje-paso11-1.JPEG)
+Introducimos un tornillo M3 de 10mm y apretamos. Este debe chocar con el tornillo central y bloquear la rotación de esta pieza.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/108e9f251f10c497877184ea19e495ff0fdbb219/imagenes/montaje-paso11-2.JPEG)
+
+# Paso 12
+Insertamos la pieza **abraza-servo** en el servo. Encaja muy justa y choca con el cable. Hay que maniobrarla un poco.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f966b5bbd3c863a52b3e4c143ecfc927aae7304c/imagenes/montaje-paso12-1.JPEG)
+Después lo fijamos con 2 tornillos, uno a cada lado, M4. El largo es de 10mm.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f966b5bbd3c863a52b3e4c143ecfc927aae7304c/imagenes/montaje-paso12-2.JPEG)
