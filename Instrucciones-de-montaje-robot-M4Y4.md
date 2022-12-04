@@ -121,3 +121,21 @@ Consiste en situar las bases de la siguiente manera y fijarlas con los apretador
 La distancia entre las dos bases debe de ser la de la batería que se vaya a poner.
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f95eff25431d98cc7a2e4bcac621a8e8f42b8949/imagenes/montaje-paso20-1.JPEG)
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f95eff25431d98cc7a2e4bcac621a8e8f42b8949/imagenes/montaje-paso20-2.JPEG)
+
+# Ultrasonidos paso 1
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso1.JPEG)
+Debemos empezar introduciendo las 4 tuercas M3 en los orificios.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso1-1.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso1-2.JPEG)
+# Ultrasonidos paso 2
+Ahora metemos el ultrasonidos en la sonrisa de la siguiente manera. Es importante la posición de los pines. Fijamos en su posición con cola caliente.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso2.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso2-2.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso2-3.JPEG)
+# Ultrasonidos paso 3
+Metemos lo anterior en la caja y fijamos mediante dos tornillos M3 de 10mm
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso3-1.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso3-2.JPEG)
+# Ultrasonidos paso 4
+Ahora nos queda fijar el conjunto a la base del robot mediante la pieza *ultrasonidos superior* y dos tornillos M3 de 16mm.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso4.JPEG)
