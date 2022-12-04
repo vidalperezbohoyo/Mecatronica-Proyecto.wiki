@@ -43,3 +43,13 @@ maya.disconnect()
 
 En este ejemplo, el robot se mueve a velocidad máxima durante 4 segundos y después se detiene.
 Después se cierra la conexión con el robot y termina el programa.
+
+## Teleop
+Para las pruebas del robot, hemos realizado diferentes programas para tele-operarlo, haciendo uso de la librería anterior.  
+Estos programas también puede servir de ejemplo para ver como funciona la librería.
+Como el robot es realmente versátil, hemos hecho varios programas para tele-operar el robot siguiendo distintas mecánicas de movimiento,
+aún así existen más.
+### Teleop-Diferencial
+En este ejemplo, podemos manejar el robot en modo diferencial. Este es el método de tracción usado en los tanques. Velocidad izquierda y velocidad derecha. Controlamos el avance y el giro usando las teclas típicas [A W S D].
+### Teleop-Ackermann
+En este ejemplo, podemos manejar el robot en modo Ackermann. Este es el modo de movimiento de un coche convencional. Dos ruedas delanteras direccionables y las traseras fijas. En este caso es tracción a las 4 ruedas. 
