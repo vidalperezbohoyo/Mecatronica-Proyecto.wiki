@@ -98,3 +98,26 @@ Ahora debemos de ir encajando las piezas hasta formar un cuadrado.
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/92a71aa32d23f08106860fb755bb03cd330a34e1/imagenes/montaje-paso1516demo.JPEG)
 Si nos fijamos en la rótula, nos damos cuenta que hay unas tuercas que no usamos. En nuestro caso, las piezas encajaban muy a presión. Pero si van un poco sueltas hay que hacer un orificio en el alumnio de tal manera que al meter un tornillo, rosque en la tuerca y fije bien ambas piezas.
 Como vemos ya tenemos el chasis principal montado.
+
+# Paso 16
+Insertamos 2 tuercas M3 en los huecos hexagonales de **apretador-Drivers** y **apretador-FPGA**. Lo hacemos para las 4 piezas (2 y 2).
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9ff4c85899b382e20a21ec5d0258cfe46b468bd1/imagenes/montaje-paso16.JPEG)
+# Paso 17
+Insertamos 3 tuercas M3 en los huecos hexagonales de **baseFPGA**.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9ff4c85899b382e20a21ec5d0258cfe46b468bd1/imagenes/montaje-paso17-1.JPEG)
+Después fijamos el zumbador y la placa usando un par de tornillos M3 de 8mm.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9ff4c85899b382e20a21ec5d0258cfe46b468bd1/imagenes/montaje-paso17.JPEG)
+
+# Paso 18
+Hacemos lo mismo pero en la base de los drivers. El concepto es el mismo. Debería quedar algo como esto. Necesitamos de los drivers L298N y los 2 reguladores de voltaje en caso de usar una batería de más de 9v.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9ff4c85899b382e20a21ec5d0258cfe46b468bd1/imagenes/montaje-paso18.JPEG)
+
+# Paso 19
+Ahora debemos situar la electrónica en la base del robot. Para ello, debemos cortar dos trozos del perfil anterior de 19,7cm y unirlos a la base mediante
+las **unionesT**. La distancia exterior entre ellas debe de ser aproximadamente 9cm para que encaje bien la electrónica.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f95eff25431d98cc7a2e4bcac621a8e8f42b8949/imagenes/montaje-paso19.JPEG)
+# Paso 20
+Consiste en situar las bases de la siguiente manera y fijarlas con los apretadores. Los 8 tornillos necesarios son de 20mm M3.
+La distancia entre las dos bases debe de ser la de la batería que se vaya a poner.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f95eff25431d98cc7a2e4bcac621a8e8f42b8949/imagenes/montaje-paso20-1.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f95eff25431d98cc7a2e4bcac621a8e8f42b8949/imagenes/montaje-paso20-2.JPEG)
