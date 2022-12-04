@@ -76,5 +76,25 @@ Introducimos un tornillo M3 de 10mm y apretamos. Este debe chocar con el tornill
 # Paso 12
 Insertamos la pieza **abraza-servo** en el servo. Encaja muy justa y choca con el cable. Hay que maniobrarla un poco.
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f966b5bbd3c863a52b3e4c143ecfc927aae7304c/imagenes/montaje-paso12-1.JPEG)
-Después lo fijamos con 2 tornillos, uno a cada lado, M4. El largo es de 10mm.
+Después lo fijamos con 2 tornillos, uno a cada lado, M4 de 10mm.
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f966b5bbd3c863a52b3e4c143ecfc927aae7304c/imagenes/montaje-paso12-2.JPEG)
+
+# Paso 14
+En este paso vamos a dejar fijo el servo en su posición. Para que sea más fácil calibrarlo luego, el servo tiene que estar en su posición 90º y la corona de dos puntas en horizontal. 
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/0d3bf3e5a573f89e04ae4b0e8c796508898d2398/imagenes/montaje-paso14-1.JPEG)
+Ahora debemos introducir los dos espaciadores del servo y unir todo mediante 2 tornillos M3 de 55mm.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/0d3bf3e5a573f89e04ae4b0e8c796508898d2398/imagenes/montaje-paso14-2.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f08341262ee1822fccdfe92cda7107abbd36d6d6/imagenes/montaje-paso14-3.JPEG)
+  
+  
+Estos pasos deberemos repetirlos para cada rueda:
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/92a71aa32d23f08106860fb755bb03cd330a34e1/imagenes/montaje-paso1415demo.JPEG)
+  
+# Paso 15
+Debemos de cortar 4 piezas de 15cm un perfil de aluminio de 1 metro de 12x12mm exterior y 10x10mm interior. Debería sobrarnos un trozo que usaremos más tarde.
+Ahora debemos de ir encajando las piezas hasta formar un cuadrado.
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/92a71aa32d23f08106860fb755bb03cd330a34e1/imagenes/montaje-paso15-1.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/92a71aa32d23f08106860fb755bb03cd330a34e1/imagenes/montaje-paso15-2.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/92a71aa32d23f08106860fb755bb03cd330a34e1/imagenes/montaje-paso1516demo.JPEG)
+Si nos fijamos en la rótula, nos damos cuenta que hay unas tuercas que no usamos. En nuestro caso, las piezas encajaban muy a presión. Pero si van un poco sueltas hay que hacer un orificio en el alumnio de tal manera que al meter un tornillo, rosque en la tuerca y fije bien ambas piezas.
+Como vemos ya tenemos el chasis principal montado.
