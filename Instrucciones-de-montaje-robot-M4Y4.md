@@ -23,23 +23,23 @@ El **precio** aproximado de los materiales es de: 56€
 
 # Listado de piezas impresas en 3D
 * Robot:
-- rueda
-- abrazaMotor 
-- abrazaMotor-rotula
-- Rotula
-- Rotador
-- placa_servo
-- espaciador
-- T_abajo
-- T_arriba
-- baseFpga
-- baseDrivers
-- agarradorCorto
-- agarradorLargo
+  - rueda
+  - abrazaMotor 
+  - abrazaMotor-rotula
+  - Rotula
+  - Rotador
+  - placa_servo
+  - espaciador
+  - T_abajo
+  - T_arriba
+  - baseFpga
+  - baseDrivers
+  - agarradorCorto
+  - agarradorLargo
 * Adaptador Ultrasonidos:
-- agarra_perfil_inf
-- agarra_perfil_superior
-- tapa
+  - agarra_perfil_inf
+  - agarra_perfil_superior
+  - tapa
 
 
 Todas estas piezas se encuentran en este repositorio en la carpeta diseños_3D.  
