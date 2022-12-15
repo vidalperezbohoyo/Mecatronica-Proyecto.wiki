@@ -18,6 +18,9 @@
 - 4x Motor DC 6V 130RPM modelo JGA25-370
 - 4x Servomotor 180º modelo MG995 con la corona de dos puntas
 - 2x Driver de motores L298N
+- 2x Regulador de voltage LM2596S
+- 1x Buzzer BQ
+- 1x Batería LIPO 11.4V 3S 5200mah
 
 ## Otros
 - 4x Juntas tóricas: 65mm OD y 5.7mm diámetro de sección
