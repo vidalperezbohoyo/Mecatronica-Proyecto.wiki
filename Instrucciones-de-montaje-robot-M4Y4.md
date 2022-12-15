@@ -14,6 +14,7 @@
 - 8x Arandela para tornillo M4
 - 8x Tornillo M3 20 mm
 
+Coste aprox : 15€
 ## Electrónica
 - 4x Motor DC 6V 130RPM modelo JGA25-370
 - 4x Servomotor 180º modelo MG995 con la corona de dos puntas
@@ -21,14 +22,18 @@
 - 2x Regulador de voltage LM2596S
 - 1x Buzzer BQ
 - 1x Batería LIPO 11.4V 3S 5200mah
+- 1x FPGA Alhambra II
 
+Coste aprox : 77€ + precio Alhambra II
 ## Otros
 - 4x Juntas tóricas: 65mm OD y 5.7mm diámetro de sección
 - 4x Bridas 4mm ancho
 - Grasa
 - Perfil de aluminio cuadrado de 1 metro de largo, de 10x10 mm interior y 12x12 mm exterior
 
-El **precio** aproximado de los materiales es de: 56€
+Coste aprox : 10€
+
+El **precio** aproximado de los materiales es de: 100€
 
 # Listado de piezas impresas en 3D
 * Robot:
