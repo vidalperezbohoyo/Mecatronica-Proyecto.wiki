@@ -1,14 +1,18 @@
 # Listado de materiales
 
 ## Tornillería
-- 4x Tornillo M3 8mm (Allen)
+- 13x Tornillo M3 8mm (Allen)
 - 4x Tornillo M3 8mm cabeza plana (Allen)
-- 4x Tuerca M3
-- 8x Tuerca M4 autoblocante
-- 8x Tornillo M3 16mm (Allen)
+- 8x Tornillo M3 16mm cabeza plana (Allen)
+- 43x Tuerca M3 hexagonal
+- 4x Tuerca M4 autoblocante
+- 10x Tornillo M3 16mm (Allen)
 - 8x Tornillo M3 55mm (Allen)
 - 8x Tornillo M4 10mm (Allen)
 - 4x Tornillo M4 35mm (Hexagonal)
+- 10x Tornillo M3 10 mm
+- 8x Arandela para tornillo M4
+- 8x Tornillo M3 20 mm
 
 ## Electrónica
 - 4x Motor DC 6V 130RPM modelo JGA25-370
@@ -17,7 +21,9 @@
 
 ## Otros
 - 4x Juntas tóricas: 65mm OD y 5.7mm diámetro de sección
-- 8x Bridas 4mm ancho
+- 4x Bridas 4mm ancho
+- Grasa
+- Perfil de aluminio cuadrado de 1 metro de largo, de 10x10 mm interior y 12x12 mm exterior
 
 El **precio** aproximado de los materiales es de: 56€
 
