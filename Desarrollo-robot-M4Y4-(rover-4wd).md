@@ -71,3 +71,8 @@ El control del robot lo vamos a hacer remotamente a través de una conexión Blu
 El cerebro del robot será una FPGA Alhambra II y la programamos vía IceStudio.  
 El objetivo es usar un bloque de IceStudio que nos permite usar un pin como Rx (recepción) serial, y leer los byte enviados (bus de 8bits).
 Para que la comunicación tenga sentido, necesitamos crear un protocolo que con sólo 8bits de información sea capaz de codificar el estado del robot.
+
+# Protocolo
+El protocolo está pensado para usarse sobre Serial. Enviado byte a byte. El receptor no necesita de varios mensajes para entender la orden. Toda la información mandada esta codificada en 8 bits.
+## Como funciona el protocolo
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/1887bb94c59ed9a4a8a0c95c2dabe15774644167/imagenes/protocolImg.jpg)
