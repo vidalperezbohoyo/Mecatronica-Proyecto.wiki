@@ -51,5 +51,9 @@ Como el robot es realmente versátil, hemos hecho varios programas para tele-ope
 aún así existen más.
 ### Teleop-Diferencial
 En este ejemplo, podemos manejar el robot en modo diferencial. Este es el método de tracción usado en los tanques. Velocidad izquierda y velocidad derecha. Controlamos el avance y el giro usando las teclas típicas [A W S D].
+### Teleop-Diferencial-GiroHolonómico
+En este ejemplo, podemos manejar el robot en modo diferencial con la diferencia es que hace un giro holonómico perfecto. En el tipo de movimiento anterior como la fricción de las juntas tóricas es muy grande, no giraba correctamente en cuanto tenía un poco de peso encima.
 ### Teleop-Ackermann
 En este ejemplo, podemos manejar el robot en modo Ackermann. Este es el modo de movimiento de un coche convencional. Dos ruedas delanteras direccionables y las traseras fijas. En este caso es tracción a las 4 ruedas. 
+### Teleop-Vectorial
+En este ejemplo, podemos manejar el robot en modo Vectorial. Este es el modo de movimiento nos permite desplazar el robot en cualquier dirección sin cambiar la orientación de la base. Esto se hace moviendo todas las ruedas de manera paralela hacia la dirección deseada y avanzar.
