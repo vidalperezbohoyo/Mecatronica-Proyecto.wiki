@@ -12,3 +12,15 @@ En esta entrada de la wiki se mostrarán tanto imágenes de M4YA ya terminado co
 
 # Vídeo Ackermann Motion
 [![Watch the video](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/video_portada/ackermann.png?raw=true)](https://www.youtube.com/watch?v=TkbgwxgWSCw)
+
+# Vídeo Differential PRO Motion
+[![Watch the video](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/video_portada/differential-pro.png?raw=true)](https://www.youtube.com/watch?v=yyDMp0WPvuU)
+
+# Vídeo Vectorial Motion
+[![Watch the video](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/video_portada/vectorial.png?raw=true)](https://www.youtube.com/watch?v=BcfWkIyMoEM)
+
+[![Watch the video](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/video_portada/vectorial2.png?raw=true)](https://www.youtube.com/watch?v=eWpyzquPqtQ)
+
+# Vídeo VU-Meter
+
+[![Watch the video](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/video_portada/vu-meter.png?raw=true)](https://www.youtube.com/watch?v=J_GOk4bjD1E)
