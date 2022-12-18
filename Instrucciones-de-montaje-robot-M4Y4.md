@@ -158,7 +158,7 @@ La distancia entre las dos bases debe de ser la de la batería que se vaya a pon
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/f95eff25431d98cc7a2e4bcac621a8e8f42b8949/imagenes/montaje-paso20-2.JPEG)
 
 # Ultrasonidos paso 1
-![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso1.JPEG)
+![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/montaje-ultra-paso1.JPEG?raw=true)
 Debemos empezar introduciendo las 4 tuercas M3 en los orificios.
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso1-1.JPEG)
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/9d50bc6ba28d8a0979ffc73c059872b1bc8597af/imagenes/montaje-ultra-paso1-2.JPEG)
