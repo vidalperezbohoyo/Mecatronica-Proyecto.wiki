@@ -9,3 +9,6 @@ En esta entrada de la wiki se mostrarán tanto imágenes de M4YA ya terminado co
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/_MG_0261.JPG?raw=true)
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/_MG_0262.JPG?raw=true)
 ![](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/_MG_0263.JPG?raw=true)
+
+# Vídeo Ackermann Motion
+[![Watch the video](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/blob/main/imagenes/M4Y4_resultado_final/video_portada/ackermann.png?raw=true)](https://www.youtube.com/watch?v=TkbgwxgWSCw)
